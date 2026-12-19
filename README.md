@@ -3,7 +3,7 @@
 Diskoro (anciennement Zikmu) est un DJ automatique pour Mac : il enchaîne tes morceaux avec des transitions de pro.
 
 ## Installer
-1. Télécharge **[Diskoro](https://github.com/redbadou/Zikmu-diffusion/releases/latest/download/Zikmu.zip)** (le fichier s'appelle encore `Zikmu.zip`) et ouvre-le : l'application Diskoro apparaît.
+1. Télécharge **[Diskoro](https://github.com/redbadou/Zikmu-diffusion/releases/latest/download/Diskoro.zip)** et ouvre-le : l'application Diskoro apparaît.
 2. Range-la dans le dossier **Applications**, puis ouvre-la.
 3. Si macOS dit qu'il ne peut pas vérifier l'application : va dans **Réglages système → Confidentialité et sécurité**, puis clique sur **« Ouvrir quand même »** (une seule fois).
 4. Diskoro te demande ton **code d'accès** : demande-le à la personne qui t'a invité, et ne le partage pas. Après plusieurs codes faux, l'accès est bloqué un moment.
