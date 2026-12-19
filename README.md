@@ -13,11 +13,16 @@ Diskoro (anciennement Zikmu) est un DJ automatique pour Mac : il enchaîne tes m
 Tes morceaux et tes calculs restent sur ton Mac. Quand une nouvelle version sort, Diskoro te la propose tout seul.
 
 ## Tu avais déjà Zikmu ?
-C'est la même application, avec un nouveau nom. Accepte la mise à jour proposée à l'écran : tes morceaux, tes soirées et tes réglages ne bougent pas. Ton icône garde l'ancien nom. Pour avoir la nouvelle, télécharge Diskoro ci-dessus, range-le dans Applications et mets l'ancien Zikmu à la corbeille : rien n'est à réinstaller.
+C'est la même application, avec un nouveau nom. Accepte la mise à jour proposée à l'écran : tes morceaux, tes soirées et tes réglages ne bougent pas. Ton icône, elle, reste l'ancienne : la mise à jour ne change que l'intérieur.
+
+## Avoir le nouveau logo sur ton icône
+Depuis la version 1.2.0, Diskoro a un logo : un demi-disque d'or et un demi-disque rouge. Pour l'avoir sur ton Mac, télécharge de nouveau Diskoro ci-dessus et range-le dans Applications à la place de l'ancien (Zikmu ou Diskoro). Rien n'est à réinstaller, tes morceaux et tes soirées restent en place.
 
 ## Premiers pas
 - **Ajouter de la musique** : « + Importer » prend tes fichiers, un dossier ou la collection d'un autre logiciel de DJ. « Musique libre » cherche des morceaux gratuits, et « Nettoyer un son » améliore un enregistrement.
 - **Préparer une soirée** : écris ce que tu veux (« 1 h de disco qui monte »), Diskoro choisit, range et enchaîne.
+- **Garder une soirée** : « Garder ce chapitre » la range sous un nom dans **Mes chapitres**. Mets plusieurs chapitres à la suite pour faire une soirée de plusieurs heures.
+- **Ranger ta musique** : fais tes playlists et marque tes favoris dans la Bibliothèque. Si un tempo est noté « à vérifier », Diskoro sait souvent le réparer tout seul.
 - **Créer une transition** : décris-la avec tes mots à l'**Assistant**, écoute, puis dis ce qu'il faut changer.
 - **Mixer et enregistrer** : le mode **Mixer** te donne les disques en entier, l'échantillonneur calé sur le tempo et le bouton **● Enregistrer mon mix**.
 
