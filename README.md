@@ -1,9 +1,9 @@
 # Diskoro
 
-Diskoro (anciennement Zikmu) est un DJ automatique pour Mac : il enchaîne tes morceaux avec des transitions de pro.
+Diskoro est un DJ automatique pour Mac : il enchaîne tes morceaux avec des transitions de pro.
 
 ## Installer
-1. Télécharge **[Diskoro](https://github.com/redbadou/Zikmu-diffusion/releases/latest/download/Diskoro.zip)** et ouvre-le : l'application Diskoro apparaît.
+1. Télécharge **[Diskoro](https://github.com/redbadou/Diskoro-diffusion/releases/latest/download/Diskoro.zip)** et ouvre-le : l'application Diskoro apparaît.
 2. Range-la dans le dossier **Applications**, puis ouvre-la.
 3. Si macOS dit qu'il ne peut pas vérifier l'application : va dans **Réglages système → Confidentialité et sécurité**, puis clique sur **« Ouvrir quand même »** (une seule fois).
 4. Diskoro te demande ton **code d'accès** : demande-le à la personne qui t'a invité, et ne le partage pas. Après plusieurs codes faux, l'accès est bloqué un moment.
@@ -11,12 +11,6 @@ Diskoro (anciennement Zikmu) est un DJ automatique pour Mac : il enchaîne tes m
 6. Choisis ton **nom de DJ** (unique, il ne pourra plus changer), puis ta version : **Amateur** (presque tout est automatique) ou **Pro** (tout à la main). Tu peux changer de version à tout moment.
 
 Tes morceaux et tes calculs restent sur ton Mac. Quand une nouvelle version sort, Diskoro te la propose tout seul.
-
-## Tu avais déjà Zikmu ?
-C'est la même application, avec un nouveau nom. Accepte la mise à jour proposée à l'écran : tes morceaux, tes soirées et tes réglages ne bougent pas. Ton icône, elle, reste l'ancienne : la mise à jour ne change que l'intérieur.
-
-## Avoir le nouveau logo sur ton icône
-Depuis la version 1.2.0, Diskoro a un logo : un demi-disque d'or et un demi-disque rouge. Pour l'avoir sur ton Mac, télécharge de nouveau Diskoro ci-dessus et range-le dans Applications à la place de l'ancien (Zikmu ou Diskoro). Rien n'est à réinstaller, tes morceaux et tes soirées restent en place.
 
 ## Premiers pas
 - **Ajouter de la musique** : « + Importer » prend tes fichiers, un dossier ou la collection d'un autre logiciel de DJ. « Musique libre » cherche des morceaux gratuits, et « Nettoyer un son » améliore un enregistrement.
