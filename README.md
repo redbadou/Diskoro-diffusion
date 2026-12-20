@@ -5,7 +5,7 @@ Diskoro est un DJ automatique pour Mac : il enchaîne tes morceaux avec des tran
 **Il te faut** : un Mac sous macOS 13 ou plus récent (puce Apple ou Intel), 6 Go libres, et un code d'accès.
 
 ## Installer
-1. Télécharge **[Diskoro](https://github.com/redbadou/Diskoro-diffusion/releases/latest/download/Diskoro.zip)** et ouvre le fichier : l'application Diskoro apparaît.
+1. Télécharge **[Diskoro](https://molcjlfluobfzcmxnvbq.supabase.co/storage/v1/object/public/diskoro/Diskoro.zip)** et ouvre le fichier : l'application Diskoro apparaît.
 2. Glisse-la dans le dossier **Applications**, puis ouvre-la.
 3. Ton Mac dit qu'il ne peut pas vérifier l'application : c'est normal. Clique sur **Terminé**, ouvre **Réglages Système → Confidentialité et sécurité**, descends jusqu'à « Sécurité » et clique sur **Ouvrir quand même**. C'est à faire une seule fois.
 4. Entre ton **code à 6 chiffres**. Il est pour toi, pour un seul Mac, et valable 7 jours. Après plusieurs codes faux, l'entrée se bloque un moment.
